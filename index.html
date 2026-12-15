@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FamPrep · What's for dinner, for every goal</title>
-<meta name="description" content="For parents with a nutrition goal who cook one dinner for the whole family. FamPrep plans the week and sizes every person's plate to their own goal. Coming soon to iPhone.">
+<meta name="description" content="For parents with a nutrition goal who cook one dinner for the whole family. FamPrep plans the week and sizes every person's plate to their own goal. Now on the App Store for iPhone.">
 <meta name="theme-color" content="#f8f8f5">
 <meta name="color-scheme" content="only light">
 <meta property="og:title" content="FamPrep · What's for dinner, for every goal">
-<meta property="og:description" content="One family dinner, every plate sized to the person eating it. Coming soon to iPhone.">
+<meta property="og:description" content="One family dinner, every plate sized to the person eating it. Now on the App Store for iPhone.">
 <meta property="og:url" content="https://famprep.app/">
 <meta property="og:image" content="https://famprep.app/apple-touch-icon.png">
 <link rel="icon" href="favicon.ico?v=3" sizes="32x32 48x48">
@@ -25,19 +25,9 @@
   h1 span { display: block; color: var(--slate); font-weight: 500; }
   .lede { margin: var(--space-6) 0 var(--space-8); color: var(--slate); font-size: 19px; line-height: 29px; max-width: 32em; }
 
-  /* EmailSignup */
-  .signup { max-width: 460px; }
-  .signup label[for] { display: block; font-size: 16px; font-weight: 600; margin-bottom: var(--space-2); }
-  .signup .row { display: flex; gap: var(--space-2); }
-  .signup input[type=email] { flex: 1; min-width: 0; min-height: 48px; padding: 0 var(--space-4); font: inherit; font-size: 17px; color: var(--ink);
-    background: var(--tile); border: 1px solid var(--stainless); border-radius: var(--radius-md); }
-  .signup input[type=email]::placeholder { color: var(--slate); }
-  .signup .note { margin-top: var(--space-2); font-size: 15px; line-height: 22px; color: var(--slate); }
-  .signup.done .row, .signup.done label[for] { display: none; }
-  .signup.done .note { margin: 0; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--ink); }
-  .signup.error input[type=email] { border-color: var(--error); }
-  .signup.error .note { color: var(--error); }
-  .hp { position: absolute; left: -9999px; }
+  /* App Store call to action */
+  .cta .btn { min-height: 52px; font-size: 17px; }
+  .cta .note { margin-top: var(--space-3); font-size: 15px; line-height: 22px; color: var(--slate); }
 
   /* The board: one dinner, four bowls (photo with its own labels) */
   .board img { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); }
@@ -79,21 +69,19 @@
     .join { padding: var(--space-16) 0; }
   }
   @media (max-width: 640px) {
-    .signup .row { flex-direction: column; }
-    .signup input[type=email] { flex: none; }
     .people li { grid-template-columns: 7em 1fr; gap: var(--space-3); }
   }
 </style>
 </head>
 <body>
-<a class="skip" href="#join-hero">Skip to the beta sign-up</a>
+<a class="skip" href="#get-hero">Skip to the App Store link</a>
 <header class="siteheader">
   <div class="wrap">
     <a class="brand" href="/"><img src="apple-touch-icon.png?v=3" width="30" height="30" alt="">FamPrep</a>
     <nav aria-label="Site">
       <a href="#how">How it works</a>
       <a href="#kids">For kids</a>
-      <a class="btn btn-sm" href="#join">Join the beta</a>
+      <a class="btn btn-sm" href="https://apps.apple.com/us/app/famprep/id6832155591">Download</a>
     </nav>
   </div>
 </header>
@@ -101,19 +89,13 @@
 <main class="wrap">
   <section class="hero">
     <div>
-      <p class="label">iPhone beta coming soon</p>
+      <p class="label">Now on the App Store · iPhone</p>
       <h1 style="margin-top: var(--space-4)">What's for dinner?<span>Sorted for the week, sized for everyone.</span></h1>
       <p class="lede">FamPrep plans your family's dinners, writes one grocery list, and tells each person how much to put on their plate, based on their own goal. Kids included, without the calorie talk.</p>
-      <!-- Sign-ups go to the "FamPrep beta" Google Form; the script at the end sends both forms. -->
-      <form class="signup" novalidate>
-        <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
-        <label for="join-hero">Get an invite to the iPhone beta</label>
-        <div class="row">
-          <input id="join-hero" type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-describedby="note-hero">
-          <button class="btn" type="submit">Join the beta</button>
-        </div>
-        <p class="note" id="note-hero" role="status">One email when the beta opens. Nothing else.</p>
-      </form>
+      <div class="cta">
+        <a class="btn" id="get-hero" href="https://apps.apple.com/us/app/famprep/id6832155591"><svg aria-hidden="true" width="17" height="20" viewBox="0 0 17 20"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2.1-.9-3.4-.9C3.5 4.8 1.9 5.8 1 7.3c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1-2.9-4.2ZM11.6 3c.7-.9 1.2-2 1.1-3.1-1 0-2.3.7-3 1.5-.7.8-1.2 1.9-1.1 3 1.1.1 2.3-.6 3-1.4Z"/></svg>Download on the App Store</a>
+        <p class="note">Free to download. Setup and your first week's plan are free.</p>
+      </div>
     </div>
 
     <figure class="board" style="margin:0">
@@ -176,18 +158,13 @@
 
   <section class="join" id="join">
     <div>
-      <h2>Save a seat at the table.</h2>
-      <p class="prose" style="color: var(--slate)">FamPrep already plans dinner for our own family every week. Leave your email and we'll send you an invite when the iPhone beta opens.</p>
+      <h2>Pull up a chair.</h2>
+      <p class="prose" style="color: var(--slate)">FamPrep plans dinner for our own family every week. Set up your household in a few minutes and see this week's plates tonight.</p>
     </div>
-    <form class="signup" novalidate>
-      <p class="hp" aria-hidden="true"><label>Company <input name="company" tabindex="-1" autocomplete="off"></label></p>
-      <label for="join-bottom">Your email</label>
-      <div class="row">
-        <input id="join-bottom" type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-describedby="note-bottom">
-        <button class="btn" type="submit">Join the beta</button>
-      </div>
-      <p class="note" id="note-bottom" role="status">One email when the beta opens. Nothing else.</p>
-    </form>
+    <div class="cta">
+      <a class="btn" href="https://apps.apple.com/us/app/famprep/id6832155591"><svg aria-hidden="true" width="17" height="20" viewBox="0 0 17 20"><path fill="currentColor" d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2.1-.9-3.4-.9C3.5 4.8 1.9 5.8 1 7.3c-1.9 3.2-.5 8 1.3 10.6.9 1.3 1.9 2.7 3.3 2.6 1.3-.1 1.8-.9 3.4-.9s2 .9 3.4.8c1.4 0 2.3-1.3 3.2-2.6 1-1.5 1.4-2.9 1.4-3-.1 0-2.8-1-2.9-4.2ZM11.6 3c.7-.9 1.2-2 1.1-3.1-1 0-2.3.7-3 1.5-.7.8-1.2 1.9-1.1 3 1.1.1 2.3-.6 3-1.4Z"/></svg>Download on the App Store</a>
+      <p class="note">For iPhone. FamPrep Family includes a 14-day free trial with the annual plan.</p>
+    </div>
   </section>
 </main>
 
@@ -197,59 +174,5 @@
     <nav aria-label="Legal"><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
   </div>
 </footer>
-<script>
-  // Google Form "FamPrep beta" (responses go to the owner's linked Google Sheet). Visitors never see Google: the
-  // page posts the answers in the background. Google doesn't let other sites read its reply (no-cors), so a
-  // request that reaches Google counts as success; check the Sheet when changing anything here.
-  const GOOGLE_FORM = {
-    endpoint: 'https://docs.google.com/forms/d/e/1FAIpQLSfy7kdEBlFObv1eQNO43qg7d52NYvXVYG4sWL-dQVUy-uPCDg/formResponse',
-    email: 'entry.1671703281',
-    source: 'entry.1920435947'
-  };
-  // Where sign-ups come from (utm_source, else the referring site), for the beta's traffic test in docs/positioning.md.
-  const params = new URLSearchParams(location.search);
-  let source = params.get('utm_source') || '';
-  try { if (!source && document.referrer) source = new URL(document.referrer).hostname; } catch (e) {}
-  source = source || 'direct';
-
-  document.querySelectorAll('form.signup').forEach(form => {
-    const note = form.querySelector('.note');
-    const button = form.querySelector('button');
-    const email = form.querySelector('input[type=email]');
-    const fail = message => {
-      form.classList.add('error');
-      note.textContent = message;
-      button.removeAttribute('aria-busy');
-      button.textContent = 'Join the beta';
-    };
-    form.addEventListener('submit', async event => {
-      event.preventDefault();
-      if (button.getAttribute('aria-busy') === 'true') return;
-      form.classList.remove('error');
-      email.value = email.value.trim();
-      if (!email.checkValidity()) {
-        fail('Enter your full email address, like name@example.com.');
-        email.focus();
-        return;
-      }
-      button.setAttribute('aria-busy', 'true');
-      button.textContent = 'Joining…';
-      const done = () => {
-        form.classList.add('done');
-        note.textContent = "You're on the list. We'll email you when the beta opens.";
-      };
-      // Bots fill the hidden "company" field; thank them and send nothing.
-      if (form.querySelector('[name=company]').value) return done();
-      const body = new URLSearchParams({ [GOOGLE_FORM.email]: email.value, [GOOGLE_FORM.source]: source });
-      try {
-        await fetch(GOOGLE_FORM.endpoint, { method: 'POST', mode: 'no-cors', body });
-        done();
-      } catch (e) {
-        console.warn('Sign-up failed:', e.message);
-        fail("That didn't go through. Please try again in a moment, or email support@famprep.app.");
-      }
-    });
-  });
-</script>
 </body>
 </html>
